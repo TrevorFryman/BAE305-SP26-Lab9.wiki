@@ -12,7 +12,7 @@ Date Submitted: April 13th, 2026
 * A computer with access to a coding hub such as VS Code or Google Colab
 
 ## Part 1 - Map it
-1. 
+1. Take a look at the provided CSV file
 # Results
 # Discussions
 # Conclusion
