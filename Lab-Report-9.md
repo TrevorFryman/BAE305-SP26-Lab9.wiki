@@ -175,7 +175,9 @@ Figure 3: An example of a graph generated within VS Code.
 
 Prompt 5: The prompts used within VS Code and GitHub to help generate the __Streamlit__ application.
 
-We were able to take what we learned from using VS Code and Google Colab to combine them into the Streamlit App. We were successfully able to generate the website required. It has the ability to select what material concentration you want to plot, the time frame you wish to see, a map of all the provided stations and their location, and 
+We were able to take what we learned from using VS Code and Google Colab to combine them into the Streamlit App. We were successfully able to generate the website required. It has the ability to select what material concentration you want to plot, the time frame you wish to see, an interactive map of all the provided stations and their location, an overall trend graph, and a specific material concentration graph over time. However, the concentration over time graph would not generate all the provided data on the graph. It would display a select amount for some of the materials, and nothing would show up for the rest. 
+
+Upon further inspection, the other data that appeared to be missing was present on the graph... but it was not being graphed. The app was cleared by the instructor, Dr. Jarro. To put it bluntly, all the data is plotted, and the required map is shown... but for some reason, the graph thinks it has superpowers and is invisible.
 
 
 * Functional Streamlit application
