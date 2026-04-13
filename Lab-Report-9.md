@@ -133,8 +133,11 @@ For our AI experience we used two seperate hubs to test our results. Cole used g
 
 <img width="832" height="695" alt="image" src="https://github.com/user-attachments/assets/6bbe0000-566b-4cd6-b17a-c3e0f8f85b90" />
 
-> Prompt 1: Prompt used within VS code to generate map with location of station.
+> Prompt 1: Prompt used within VS Code to generate a map with the locations of the stations.
 
+<img width="515" height="151" alt="image" src="https://github.com/user-attachments/assets/d839e42b-fbbc-4301-b6a0-211d2f39ee22" />
+
+> Prompt 2: Prompt used within Google Colab to help generate a map with locations of the stations.
 * Map visualization of station locations
 
 
@@ -143,7 +146,11 @@ For our AI experience we used two seperate hubs to test our results. Cole used g
 
 <img width="383" height="404" alt="image" src="https://github.com/user-attachments/assets/25628425-2ade-42c6-9fd6-95a381237e19" />
 
-> Prompt 3: Prompted to help generate the grapsh showing trends over time from the stations.
+> Prompt 3: Prompted to help generate the graphs showing trends over time from the stations on VS Code.
+
+<img width="387" height="247" alt="image" src="https://github.com/user-attachments/assets/ff440cc9-9958-427c-bed5-230ec1b082f3" />
+
+> Prompt 4: Code used in Google Colab to generate the plots over time.
 
 * Graphs showing parameter trends over time
 * Multi-parameter comparison plots
