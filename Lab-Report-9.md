@@ -2,7 +2,7 @@
 * Cole Crumbaker
 * Trevor Fryman
 
-Date submitted: 
+Date submitted: April 13, 2026
 
 ## **Introduction**
 
@@ -126,38 +126,35 @@ Streamlit is a framework that converts Python scripts into interactive web appli
 
 ### **Prompt Logging Format**
 
-For each AI-generated code segment, include:
-
-**Goal**
-
-* One sentence describing the task
-
-**Model**
-
-* Name and version of the AI model used
-
-**Prompt**
-
-* Full prompt used to generate the code
-
+For our AI experience we used two seperate hubs to test our results. Cole used google colab and Trevor used VS code. We eached experiences our own troubles will using the AI prompts within our respective program.
 
 
 ### **Part 1 Results**
 
-* Python code for filtering station data
+<img width="832" height="695" alt="image" src="https://github.com/user-attachments/assets/6bbe0000-566b-4cd6-b17a-c3e0f8f85b90" />
+
+> Prompt 1: Prompt used within VS code to generate map with location of station.
+
 * Map visualization of station locations
 
 
 
 ### **Part 2 Results**
 
-* Code for filtering and plotting water quality data
+<img width="383" height="404" alt="image" src="https://github.com/user-attachments/assets/25628425-2ade-42c6-9fd6-95a381237e19" />
+
+> Prompt 3: Prompted to help generate the grapsh showing trends over time from the stations.
+
 * Graphs showing parameter trends over time
 * Multi-parameter comparison plots
 
 
 
 ### **Part 3 Results**
+
+<img width="606" height="359" alt="image" src="https://github.com/user-attachments/assets/e098f63e-53ec-481c-8962-c095656ce04d" />
+
+>Prompt 5: The prompts used within VS code and Github to help generate the __Streamlit__ application.
 
 * Functional Streamlit application
 * GitHub repository link
